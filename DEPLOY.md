@@ -10,7 +10,7 @@ a free server is far too small to run an 8B model.
 | Hosting, alternative | AWS EC2 | Good AWS practice; needs a card. Check what your account's free offer covers, and set a billing alert. |
 | LLM | **Groq** free tier | Fast (a run takes well under a minute), rate-limited per minute and per day. |
 
-`PUBLIC_MODE=1` (set in the Dockerfile) protects the free quota: 10 runs per visitor per hour, 25 LLM runs
+`PUBLIC_MODE=1` (set in the Dockerfile) protects the free quota: 10 runs per visitor per hour, 15 LLM runs
 per day, 5 MB uploads, and runs deleted after an hour. Change these with environment variables
 (`RUNS_PER_HOUR`, `LLM_RUNS_PER_DAY`, `MAX_UPLOAD_MB`, `KEEP_RUNS_MINUTES`).
 

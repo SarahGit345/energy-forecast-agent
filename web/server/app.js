@@ -53,7 +53,7 @@ export function createApp({
     maxUploadMb: Number(env.MAX_UPLOAD_MB ?? (PUBLIC ? 5 : 25)),
     maxRows: Number(env.MAX_ROWS ?? 50000),
     runsPerHourPerVisitor: Number(env.RUNS_PER_HOUR ?? (PUBLIC ? 10 : Infinity)),
-    llmRunsPerDay: Number(env.LLM_RUNS_PER_DAY ?? (PUBLIC ? 25 : Infinity)),
+    llmRunsPerDay: Number(env.LLM_RUNS_PER_DAY ?? (PUBLIC ? 15 : Infinity)), // Groq free tier: ~200k tokens a day
     keepRunsMinutes: Number(env.KEEP_RUNS_MINUTES ?? (PUBLIC ? 60 : Infinity)),
   };
   const provider = (env.LLM_PROVIDER ?? "ollama").toLowerCase();
