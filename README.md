@@ -11,6 +11,8 @@ short_description: Day-ahead wind forecasting and an LLM data-cleaning agent
 
 # Energy Forecast Agent
 
+[![tests](https://github.com/SarahGit345/energy-forecast-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/SarahGit345/energy-forecast-agent/actions/workflows/tests.yml)
+
 Two connected pieces in one repo:
 
 1. **A day-ahead wind generation forecaster for Germany.** XGBoost on public grid and weather data, measured against simple baselines.

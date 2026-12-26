@@ -12,6 +12,9 @@ RUN npm run build && npm prune --omit=dev
 
 # --- 2. runtime: Python for the agent, plus the Node binary for the server ------
 FROM python:3.13-slim
+# The Node binary needs the C++ runtime libraries, which slim images may not include.
+RUN apt-get update && apt-get install -y --no-install-recommends libstdc++6 \
+    && rm -rf /var/lib/apt/lists/*
 COPY --from=web /usr/local/bin/node /usr/local/bin/node
 
 RUN useradd -m -u 1000 user
