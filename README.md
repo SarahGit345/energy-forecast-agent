@@ -282,3 +282,7 @@ web/        React frontend (client/) + Node/Express backend (server/)
 tests/      pytest: features and leakage, split, metrics, SQLite, corruption, tools, graph with a fake LLM, dashboard
 reports/    charts, results tables, example EDA report
 ```
+
+## License
+
+The code is released under the [MIT License](LICENSE). The data comes from Open Power System Data and Open-Meteo (ERA5) under their own licences and is not included in this repository, apart from the small synthetic samples and saved results.
