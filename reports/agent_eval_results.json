@@ -1,0 +1,452 @@
+[
+  {
+    "label": "rules_only",
+    "table": [
+      {
+        "type": "missing_block",
+        "truth": 17,
+        "detected": 17,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "spike",
+        "truth": 22,
+        "detected": 22,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "duplicate",
+        "truth": 10,
+        "detected": 10,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "unit_error",
+        "truth": 7,
+        "detected": 7,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "stuck",
+        "truth": 17,
+        "detected": 17,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "negative",
+        "truth": 11,
+        "detected": 11,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "all",
+        "truth": 84,
+        "detected": 84,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      }
+    ],
+    "per_file": [
+      {
+        "file": "corrupt_01",
+        "runtime_s": 11.0,
+        "issues": 8,
+        "truth": 8,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_02",
+        "runtime_s": 2.2,
+        "issues": 10,
+        "truth": 10,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_03",
+        "runtime_s": 1.7,
+        "issues": 6,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_04",
+        "runtime_s": 2.7,
+        "issues": 9,
+        "truth": 9,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_05",
+        "runtime_s": 2.8,
+        "issues": 9,
+        "truth": 9,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_06",
+        "runtime_s": 2.5,
+        "issues": 11,
+        "truth": 11,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_07",
+        "runtime_s": 2.0,
+        "issues": 7,
+        "truth": 7,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_08",
+        "runtime_s": 1.6,
+        "issues": 7,
+        "truth": 7,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_09",
+        "runtime_s": 2.0,
+        "issues": 8,
+        "truth": 8,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      },
+      {
+        "file": "corrupt_10",
+        "runtime_s": 2.2,
+        "issues": 9,
+        "truth": 9,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 0,
+        "notes": []
+      }
+    ],
+    "runtime_median_s": 2.2,
+    "runtime_p95_s": 7.309999999999992
+  },
+  {
+    "label": "agent_ollama_qwen3_8b",
+    "table": [
+      {
+        "type": "missing_block",
+        "truth": 17,
+        "detected": 17,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 0.9411764705882353
+      },
+      {
+        "type": "spike",
+        "truth": 22,
+        "detected": 22,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "duplicate",
+        "truth": 10,
+        "detected": 10,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "unit_error",
+        "truth": 7,
+        "detected": 7,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "stuck",
+        "truth": 17,
+        "detected": 16,
+        "false_alarms": 0,
+        "recall": 0.9411764705882353,
+        "precision": 1.0,
+        "fixed_correctly": 0.9411764705882353
+      },
+      {
+        "type": "negative",
+        "truth": 11,
+        "detected": 11,
+        "false_alarms": 0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fixed_correctly": 1.0
+      },
+      {
+        "type": "all",
+        "truth": 84,
+        "detected": 83,
+        "false_alarms": 0,
+        "recall": 0.9880952380952381,
+        "precision": 1.0,
+        "fixed_correctly": 0.9761904761904762
+      }
+    ],
+    "per_file": [
+      {
+        "file": "corrupt_01",
+        "runtime_s": 494.3,
+        "issues": 8,
+        "truth": 8,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [
+          "inspect"
+        ],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 16,
+        "llm_calls": 4,
+        "notes": [
+          "inspect: tool-calling failed: ResponseError: llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain c"
+        ]
+      },
+      {
+        "file": "corrupt_02",
+        "runtime_s": 699.0,
+        "issues": 9,
+        "truth": 10,
+        "missed": [
+          "stuck"
+        ],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_03",
+        "runtime_s": 585.3,
+        "issues": 6,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_04",
+        "runtime_s": 643.4,
+        "issues": 9,
+        "truth": 9,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_05",
+        "runtime_s": 614.0,
+        "issues": 9,
+        "truth": 9,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_06",
+        "runtime_s": 761.3,
+        "issues": 11,
+        "truth": 11,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_07",
+        "runtime_s": 733.3,
+        "issues": 7,
+        "truth": 7,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_08",
+        "runtime_s": 689.6,
+        "issues": 7,
+        "truth": 7,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_09",
+        "runtime_s": 654.2,
+        "issues": 8,
+        "truth": 8,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 16,
+        "llm_tool_calls_accepted": 16,
+        "guard_calls": 0,
+        "llm_calls": 4,
+        "notes": []
+      },
+      {
+        "file": "corrupt_10",
+        "runtime_s": 605.6,
+        "issues": 9,
+        "truth": 9,
+        "missed": [],
+        "false_alarms": [],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 12,
+        "llm_tool_calls_accepted": 12,
+        "guard_calls": 4,
+        "llm_calls": 4,
+        "notes": []
+      }
+    ],
+    "runtime_median_s": 648.8,
+    "runtime_p95_s": 748.6999999999999
+  }
+]

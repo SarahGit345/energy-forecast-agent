@@ -1,0 +1,55 @@
+[
+  {
+    "type": "spike",
+    "column": "wind_generation",
+    "start": "2019-01-08T15:00:00Z",
+    "end": "2019-01-08T15:00:00Z",
+    "hours": 1,
+    "factor": 3.6,
+    "original": 42066.0
+  },
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-01-25T16:00:00Z",
+    "end": "2019-01-25T16:00:00Z",
+    "hours": 1,
+    "factor": 3.8,
+    "original": 73077.0
+  },
+  {
+    "type": "duplicate",
+    "column": null,
+    "start": "2019-09-15T22:00:00Z",
+    "end": "2019-11-24T06:00:00Z",
+    "timestamps": [
+      "2019-09-15T22:00:00Z",
+      "2019-11-24T06:00:00Z"
+    ],
+    "hours": 2
+  },
+  {
+    "type": "stuck",
+    "column": "windspeed_100m",
+    "start": "2019-09-27T04:00:00Z",
+    "end": "2019-09-27T09:00:00Z",
+    "hours": 6,
+    "value": 7.635454545454545
+  },
+  {
+    "type": "missing_block",
+    "column": "load",
+    "start": "2019-10-12T11:00:00Z",
+    "end": "2019-10-12T14:00:00Z",
+    "hours": 4,
+    "mode": "nan"
+  },
+  {
+    "type": "unit_error",
+    "column": "wind_generation",
+    "start": "2019-10-27T03:00:00Z",
+    "end": "2019-10-29T20:00:00Z",
+    "hours": 66,
+    "factor": 0.1
+  }
+]

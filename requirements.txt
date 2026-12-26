@@ -1,0 +1,30 @@
+# Data
+pandas>=2.2
+numpy>=1.26
+pyarrow>=15
+
+# Charts
+matplotlib>=3.8
+seaborn>=0.13
+
+# Models
+scikit-learn>=1.4
+xgboost>=2.0
+holidays>=0.40
+
+# Agent / LLM
+langchain>=0.3
+langchain-core>=0.3
+langgraph>=0.2
+langchain-ollama
+langchain-groq>=0.2
+langchain-openai>=0.2
+langchain-anthropic>=0.3
+pydantic>=2.6
+python-dotenv>=1.0
+
+# UI (optional)
+streamlit>=1.35
+
+# Tests
+pytest>=8.0

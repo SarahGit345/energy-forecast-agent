@@ -1,0 +1,71 @@
+[
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-03-04T07:00:00Z",
+    "end": "2019-03-04T07:00:00Z",
+    "hours": 1,
+    "factor": 2.9,
+    "original": 67299.0
+  },
+  {
+    "type": "stuck",
+    "column": "wind_generation",
+    "start": "2019-03-10T07:00:00Z",
+    "end": "2019-03-10T16:00:00Z",
+    "hours": 10,
+    "value": 15866.0
+  },
+  {
+    "type": "spike",
+    "column": "wind_generation",
+    "start": "2019-04-14T05:00:00Z",
+    "end": "2019-04-14T05:00:00Z",
+    "hours": 1,
+    "factor": 3.1,
+    "original": 12068.0
+  },
+  {
+    "type": "unit_error",
+    "column": "wind_generation",
+    "start": "2019-09-30T09:00:00Z",
+    "end": "2019-10-01T15:00:00Z",
+    "hours": 31,
+    "factor": 0.1
+  },
+  {
+    "type": "missing_block",
+    "column": "windspeed_100m",
+    "start": "2019-10-24T15:00:00Z",
+    "end": "2019-10-24T17:00:00Z",
+    "hours": 3,
+    "mode": "nan"
+  },
+  {
+    "type": "stuck",
+    "column": "load",
+    "start": "2019-11-01T19:00:00Z",
+    "end": "2019-11-02T04:00:00Z",
+    "hours": 10,
+    "value": 53697.0
+  },
+  {
+    "type": "duplicate",
+    "column": null,
+    "start": "2019-11-15T19:00:00Z",
+    "end": "2019-11-15T19:00:00Z",
+    "timestamps": [
+      "2019-11-15T19:00:00Z"
+    ],
+    "hours": 1
+  },
+  {
+    "type": "spike",
+    "column": "wind_generation",
+    "start": "2019-12-13T09:00:00Z",
+    "end": "2019-12-13T09:00:00Z",
+    "hours": 1,
+    "factor": 2.9,
+    "original": 24495.0
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "type": "duplicate",
+    "column": null,
+    "start": "2019-01-26T12:00:00Z",
+    "end": "2019-09-04T20:00:00Z",
+    "timestamps": [
+      "2019-01-26T12:00:00Z",
+      "2019-03-17T05:00:00Z",
+      "2019-04-09T12:00:00Z",
+      "2019-05-04T11:00:00Z",
+      "2019-08-25T15:00:00Z",
+      "2019-09-04T20:00:00Z"
+    ],
+    "hours": 6
+  },
+  {
+    "type": "unit_error",
+    "column": "load",
+    "start": "2019-03-09T09:00:00Z",
+    "end": "2019-03-10T23:00:00Z",
+    "hours": 39,
+    "factor": 0.001
+  },
+  {
+    "type": "missing_block",
+    "column": "load",
+    "start": "2019-03-20T13:00:00Z",
+    "end": "2019-03-21T12:00:00Z",
+    "hours": 24,
+    "mode": "nan"
+  },
+  {
+    "type": "stuck",
+    "column": "load",
+    "start": "2019-05-25T11:00:00Z",
+    "end": "2019-05-27T02:00:00Z",
+    "hours": 40,
+    "value": 51753.0
+  },
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-06-26T19:00:00Z",
+    "end": "2019-06-26T19:00:00Z",
+    "hours": 1,
+    "factor": 6.5,
+    "original": 59984.0
+  },
+  {
+    "type": "spike",
+    "column": "wind_generation",
+    "start": "2019-10-06T11:00:00Z",
+    "end": "2019-10-06T11:00:00Z",
+    "hours": 1,
+    "factor": 6.1,
+    "original": 14803.0
+  },
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-10-25T10:00:00Z",
+    "end": "2019-10-25T10:00:00Z",
+    "hours": 1,
+    "factor": 7.8,
+    "original": 67700.0
+  },
+  {
+    "type": "stuck",
+    "column": "wind_generation",
+    "start": "2019-12-21T13:00:00Z",
+    "end": "2019-12-23T06:00:00Z",
+    "hours": 42,
+    "value": 13016.0
+  }
+]

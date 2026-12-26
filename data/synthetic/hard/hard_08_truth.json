@@ -1,0 +1,56 @@
+[
+  {
+    "type": "duplicate",
+    "column": null,
+    "start": "2019-02-27T18:00:00Z",
+    "end": "2019-05-22T23:00:00Z",
+    "timestamps": [
+      "2019-02-27T18:00:00Z",
+      "2019-05-22T23:00:00Z"
+    ],
+    "hours": 2
+  },
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-04-04T15:00:00Z",
+    "end": "2019-04-04T15:00:00Z",
+    "hours": 1,
+    "factor": 3.6,
+    "original": 64588.0
+  },
+  {
+    "type": "missing_block",
+    "column": "temperature",
+    "start": "2019-07-08T11:00:00Z",
+    "end": "2019-07-08T11:00:00Z",
+    "hours": 1,
+    "mode": "nan"
+  },
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-08-13T12:00:00Z",
+    "end": "2019-08-13T12:00:00Z",
+    "hours": 1,
+    "factor": 3.8,
+    "original": 61169.0
+  },
+  {
+    "type": "spike",
+    "column": "wind_generation",
+    "start": "2019-09-06T09:00:00Z",
+    "end": "2019-09-06T09:00:00Z",
+    "hours": 1,
+    "factor": 2.5,
+    "original": 12142.0
+  },
+  {
+    "type": "stuck",
+    "column": "temperature",
+    "start": "2019-10-30T10:00:00Z",
+    "end": "2019-10-30T16:00:00Z",
+    "hours": 7,
+    "value": 7.263636363636365
+  }
+]

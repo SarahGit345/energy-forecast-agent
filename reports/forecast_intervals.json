@@ -1,0 +1,78 @@
+{
+  "calibration": {
+    "xgboost": {
+      "n_estimators": 172,
+      "conformal_offset_mw": 160.1,
+      "raw_coverage_validation_pct": 76.5,
+      "raw_coverage_test_pct": 75.8
+    },
+    "xgboost_no_weather": {
+      "n_estimators": 29,
+      "conformal_offset_mw": 2731.5,
+      "raw_coverage_validation_pct": 63.1,
+      "raw_coverage_test_pct": 67.1
+    }
+  },
+  "metrics": [
+    {
+      "model": "xgboost",
+      "split": "validation",
+      "coverage_pct": 80.01,
+      "width_mw": 5530.86,
+      "pinball_mw": 541.49,
+      "below_p10_pct": 7.98,
+      "above_p90_pct": 12.01,
+      "hours": 8760
+    },
+    {
+      "model": "xgboost_no_weather",
+      "split": "validation",
+      "coverage_pct": 80.01,
+      "width_mw": 24243.69,
+      "pinball_mw": 2367.72,
+      "below_p10_pct": 7.64,
+      "above_p90_pct": 12.35,
+      "hours": 8760
+    },
+    {
+      "model": "persistence",
+      "split": "validation",
+      "coverage_pct": 80.0,
+      "width_mw": 23824.14,
+      "pinball_mw": 2591.21,
+      "below_p10_pct": 10.0,
+      "above_p90_pct": 10.0,
+      "hours": 8760
+    },
+    {
+      "model": "xgboost",
+      "split": "test",
+      "coverage_pct": 79.84,
+      "width_mw": 5740.64,
+      "pinball_mw": 569.83,
+      "below_p10_pct": 9.0,
+      "above_p90_pct": 11.16,
+      "hours": 6576
+    },
+    {
+      "model": "xgboost_no_weather",
+      "split": "test",
+      "coverage_pct": 86.21,
+      "width_mw": 27150.71,
+      "pinball_mw": 2403.67,
+      "below_p10_pct": 2.34,
+      "above_p90_pct": 11.45,
+      "hours": 6576
+    },
+    {
+      "model": "persistence",
+      "split": "test",
+      "coverage_pct": 78.45,
+      "width_mw": 23476.14,
+      "pinball_mw": 2721.97,
+      "below_p10_pct": 11.39,
+      "above_p90_pct": 10.16,
+      "hours": 6576
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "source": "data/synthetic/corrupt_03.csv",
+  "llm": "ollama:qwen3:8b",
+  "runtime_s": 611.8,
+  "issues": [
+    {
+      "id": "I1",
+      "finding_id": "F1",
+      "issue_type": "missing_block",
+      "column": null,
+      "start": "2019-02-23T09:00:00Z",
+      "end": "2019-02-24T03:00:00Z",
+      "hours": 19,
+      "severity": "high",
+      "evidence": "19 hourly rows are absent from the time index"
+    },
+    {
+      "id": "I2",
+      "finding_id": "F2",
+      "issue_type": "missing_block",
+      "column": "windspeed_100m",
+      "start": "2019-04-04T02:00:00Z",
+      "end": "2019-04-06T00:00:00Z",
+      "hours": 47,
+      "severity": "high",
+      "evidence": "47 consecutive NaN values"
+    },
+    {
+      "id": "I3",
+      "finding_id": "F3",
+      "issue_type": "duplicate",
+      "column": null,
+      "start": "2019-11-09T17:00:00Z",
+      "end": "2019-12-13T16:00:00Z",
+      "hours": 2,
+      "severity": "medium",
+      "evidence": "2 timestamps appear twice (identical copies): 2019-11-09T17:00:00Z, 2019-12-13T16:00:00Z"
+    },
+    {
+      "id": "I4",
+      "finding_id": "F4",
+      "issue_type": "spike",
+      "column": "wind_generation",
+      "start": "2019-04-15T17:00:00Z",
+      "end": "2019-04-15T17:00:00Z",
+      "hours": 1,
+      "severity": "high",
+      "evidence": "value 282,861.6 vs neighbour median 19,937.5 (14.2x, score 306, threshold 15)"
+    },
+    {
+      "id": "I5",
+      "finding_id": "F5",
+      "issue_type": "stuck",
+      "column": "load",
+      "start": "2019-03-20T17:00:00Z",
+      "end": "2019-03-22T06:00:00Z",
+      "hours": 38,
+      "severity": "high",
+      "evidence": "value 66,845.000 repeated for 38 consecutive hours (min_run 12)"
+    },
+    {
+      "id": "I6",
+      "finding_id": "F6",
+      "issue_type": "negative",
+      "column": "wind_generation",
+      "start": "2019-08-06T10:00:00Z",
+      "end": "2019-08-06T13:00:00Z",
+      "hours": 4,
+      "severity": "high",
+      "evidence": "4 negative values, minimum -11,377.0"
+    }
+  ],
+  "dismissed": [
+    {
+      "finding_id": "F7",
+      "kind": "often_negative",
+      "column": "temperature",
+      "detail": "264 negative hours (3.0% of values), minimum -5.42; a column this often negative is probably a quantity that can be negative",
+      "reason": "a column this often negative is probably a quantity that can be negative"
+    }
+  ],
+  "log": [
+    {
+      "step": {
+        "issue_id": "I3",
+        "action": "drop_duplicates",
+        "column": null,
+        "start": "2019-11-09T17:00:00Z",
+        "end": "2019-12-13T16:00:00Z",
+        "factor": null,
+        "reason": "Duplicate timestamps identified, should be dropped."
+      },
+      "status": "applied",
+      "message": "dropped 2 duplicate rows (kept first copy)",
+      "cells_changed": 8
+    },
+    {
+      "step": {
+        "issue_id": "I4",
+        "action": "replace_spikes",
+        "column": "wind_generation",
+        "start": "2019-04-15T17:00:00Z",
+        "end": "2019-04-15T17:00:00Z",
+        "factor": null,
+        "reason": "Spike detected with high score, should be replaced."
+      },
+      "status": "applied",
+      "message": "replaced 1 spike values by interpolation",
+      "cells_changed": 1
+    },
+    {
+      "step": {
+        "issue_id": "I5",
+        "action": "null_period",
+        "column": "load",
+        "start": "2019-03-20T17:00:00Z",
+        "end": "2019-03-22T06:00:00Z",
+        "factor": null,
+        "reason": "Stuck values detected, should be marked as null."
+      },
+      "status": "applied",
+      "message": "set 38 untrustworthy values to NaN and flagged them",
+      "cells_changed": 38
+    },
+    {
+      "step": {
+        "issue_id": "I6",
+        "action": "clip_negative",
+        "column": "wind_generation",
+        "start": "2019-08-06T10:00:00Z",
+        "end": "2019-08-06T13:00:00Z",
+        "factor": null,
+        "reason": "Negative values detected, should be clipped to zero."
+      },
+      "status": "applied",
+      "message": "set 4 negative values to 0",
+      "cells_changed": 4
+    },
+    {
+      "step": {
+        "issue_id": "I1",
+        "action": "mark_gap",
+        "column": null,
+        "start": "2019-02-23T09:00:00Z",
+        "end": "2019-02-24T03:00:00Z",
+        "factor": null,
+        "reason": "Missing block longer than 6 hours, should be marked as gap."
+      },
+      "status": "applied",
+      "message": "left 76 values missing and set flag_* = True",
+      "cells_changed": 76
+    },
+    {
+      "step": {
+        "issue_id": "I2",
+        "action": "mark_gap",
+        "column": "windspeed_100m",
+        "start": "2019-04-04T02:00:00Z",
+        "end": "2019-04-06T00:00:00Z",
+        "factor": null,
+        "reason": "Missing block longer than 6 hours, should be marked as gap."
+      },
+      "status": "applied",
+      "message": "left 47 values missing and set flag_* = True",
+      "cells_changed": 47
+    }
+  ],
+  "unresolved": [],
+  "llm_tool_calls": [
+    {
+      "tool": "find_outliers",
+      "column": "wind_generation",
+      "accepted": true
+    },
+    {
+      "tool": "find_outliers",
+      "column": "load",
+      "accepted": true
+    },
+    {
+      "tool": "find_outliers",
+      "column": "windspeed_100m",
+      "accepted": true
+    },
+    {
+      "tool": "find_outliers",
+      "column": "temperature",
+      "accepted": true
+    },
+    {
+      "tool": "find_scale_shifts",
+      "column": "wind_generation",
+      "accepted": true
+    },
+    {
+      "tool": "find_scale_shifts",
+      "column": "load",
+      "accepted": true
+    },
+    {
+      "tool": "find_scale_shifts",
+      "column": "windspeed_100m",
+      "accepted": true
+    },
+    {
+      "tool": "find_scale_shifts",
+      "column": "temperature",
+      "accepted": true
+    },
+    {
+      "tool": "find_stuck_values",
+      "column": "wind_generation",
+      "accepted": true
+    },
+    {
+      "tool": "find_stuck_values",
+      "column": "load",
+      "accepted": true
+    },
+    {
+      "tool": "find_stuck_values",
+      "column": "windspeed_100m",
+      "accepted": true
+    },
+    {
+      "tool": "find_stuck_values",
+      "column": "temperature",
+      "accepted": true
+    },
+    {
+      "tool": "find_negative",
+      "column": "wind_generation",
+      "accepted": true
+    },
+    {
+      "tool": "find_negative",
+      "column": "load",
+      "accepted": true
+    },
+    {
+      "tool": "find_negative",
+      "column": "windspeed_100m",
+      "accepted": true
+    },
+    {
+      "tool": "find_negative",
+      "column": "temperature",
+      "accepted": true
+    }
+  ],
+  "guard_calls": [],
+  "fallbacks": [],
+  "notes": []
+}

@@ -1,0 +1,10 @@
+# Only what the hosted web app needs (the agent + charts). Training needs requirements.txt.
+pandas
+numpy
+matplotlib
+seaborn
+pydantic
+python-dotenv
+langchain-core
+langgraph
+langchain-groq

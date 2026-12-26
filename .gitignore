@@ -1,0 +1,45 @@
+# Secrets and private notes
+.env
+CLAUDE.md
+
+# Data (raw and processed are never committed)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Databases and models
+*.sqlite
+*.sqlite3
+*.db
+models/
+*.joblib
+*.pkl
+*.ubj
+*.json.model
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated run outputs (regenerate with the commands in the README)
+reports/logs/
+reports/agent_eval/
+reports/dashboard_run/
+reports/rules_demo/
+reports/web_runs/
+reports/groq_test/
+
+# Web app
+web/node_modules/
+web/dist/
+
+# Exception: the small forecasts database is committed so the hosted demo can be built from the repo (about 5 MB, via Git LFS).
+!data/processed/forecasts.sqlite

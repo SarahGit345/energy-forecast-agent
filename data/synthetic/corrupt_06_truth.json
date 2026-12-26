@@ -1,0 +1,93 @@
+[
+  {
+    "type": "duplicate",
+    "column": null,
+    "start": "2019-01-06T05:00:00Z",
+    "end": "2019-11-12T13:00:00Z",
+    "timestamps": [
+      "2019-01-06T05:00:00Z",
+      "2019-11-12T13:00:00Z"
+    ],
+    "hours": 2
+  },
+  {
+    "type": "missing_block",
+    "column": "temperature",
+    "start": "2019-01-11T03:00:00Z",
+    "end": "2019-01-12T07:00:00Z",
+    "hours": 29,
+    "mode": "nan"
+  },
+  {
+    "type": "stuck",
+    "column": "load",
+    "start": "2019-02-05T00:00:00Z",
+    "end": "2019-02-06T18:00:00Z",
+    "hours": 43,
+    "value": 54172.0
+  },
+  {
+    "type": "spike",
+    "column": "wind_generation",
+    "start": "2019-03-14T15:00:00Z",
+    "end": "2019-03-14T15:00:00Z",
+    "hours": 1,
+    "factor": 9.5,
+    "original": 38666.0
+  },
+  {
+    "type": "missing_block",
+    "column": null,
+    "start": "2019-04-24T19:00:00Z",
+    "end": "2019-04-26T13:00:00Z",
+    "hours": 43,
+    "mode": "rows_removed"
+  },
+  {
+    "type": "unit_error",
+    "column": "load",
+    "start": "2019-05-11T12:00:00Z",
+    "end": "2019-05-12T18:00:00Z",
+    "hours": 31,
+    "factor": 0.001
+  },
+  {
+    "type": "stuck",
+    "column": "windspeed_100m",
+    "start": "2019-06-27T13:00:00Z",
+    "end": "2019-06-29T12:00:00Z",
+    "hours": 48,
+    "value": 7.176363636363636
+  },
+  {
+    "type": "spike",
+    "column": "load",
+    "start": "2019-07-23T11:00:00Z",
+    "end": "2019-07-23T11:00:00Z",
+    "hours": 1,
+    "factor": 10.0,
+    "original": 65961.0
+  },
+  {
+    "type": "negative",
+    "column": "wind_generation",
+    "start": "2019-09-17T05:00:00Z",
+    "end": "2019-09-17T07:00:00Z",
+    "hours": 3
+  },
+  {
+    "type": "missing_block",
+    "column": null,
+    "start": "2019-10-24T09:00:00Z",
+    "end": "2019-10-25T11:00:00Z",
+    "hours": 27,
+    "mode": "rows_removed"
+  },
+  {
+    "type": "negative",
+    "column": "wind_generation",
+    "start": "2019-12-12T10:00:00Z",
+    "end": "2019-12-12T11:00:00Z",
+    "hours": 2
+  }
+]
