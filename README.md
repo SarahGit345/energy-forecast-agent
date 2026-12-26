@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/SarahGit345/energy-forecast-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/SarahGit345/energy-forecast-agent/actions/workflows/tests.yml)
 
+**Live demo:** https://energy-forecast-agent.onrender.com (free server: the first visit after a quiet spell takes about a minute to wake up)
+
 Two connected pieces in one repo:
 
 1. **A day-ahead wind generation forecaster for Germany.** XGBoost on public grid and weather data, measured against simple baselines.
@@ -79,7 +81,7 @@ Besides the Streamlit dashboard, there is a small web app in [web/](web/): a **R
 
 It has four pages: **Home** (what the project does, key results, a live preview chart), **Forecast** (a dashboard: period presets, model toggles, actual-vs-forecast chart, error by hour of day, model leaderboard), **Data agent** (pick a sample or drag in a CSV, watch the five graph steps run live, then browse issues, cleaning steps, before/after charts and the report) and **How it works** (the key ideas and the agent evaluation). Results are read live from the saved metrics and evaluation files.
 
-**Online demo:** the app deploys for free with Docker on Render (or AWS EC2), using Groq's free LLM tier for the AI agent. See [DEPLOY.md](DEPLOY.md).
+**Online demo:** live at https://energy-forecast-agent.onrender.com. It runs with Docker on Render's free plan (AWS EC2 also works), using Groq's free LLM tier for the AI agent. See [DEPLOY.md](DEPLOY.md).
 
 ```powershell
 cd web
