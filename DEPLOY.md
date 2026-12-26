@@ -6,8 +6,9 @@ a free server is far too small to run an 8B model.
 
 | Piece | Free option | Notes |
 |---|---|---|
-| Hosting | **Hugging Face Spaces** (Docker) | Free, no card. 2 CPUs, 16 GB RAM. Sleeps after 48 h without visitors and wakes on the next visit (~1 min). |
+| Hosting | **Render** free web service (Docker) | Free, no card. 512 MB RAM and a small share of a CPU, so runs are slower than on a laptop. Sleeps after 15 idle minutes and wakes on the next visit (about a minute). |
 | Hosting, alternative | AWS EC2 | Good AWS practice; needs a card. Check what your account's free offer covers, and set a billing alert. |
+| Not used | Hugging Face Spaces | Since 2026, Docker Spaces need a paid PRO plan; only static Spaces are free. |
 | LLM | **Groq** free tier | Fast (a run takes well under a minute), rate-limited per minute and per day. |
 
 `PUBLIC_MODE=1` (set in the Dockerfile) protects the free quota: 10 runs per visitor per hour, 15 LLM runs
@@ -29,36 +30,22 @@ The key lives only in `.env` (never committed) or in the host's secret settings.
 
 ## 2. Put the code on GitHub
 
+Create an empty repository on github.com (no README or .gitignore), then:
 ```powershell
-git init
-git lfs install
-git add .
-git commit -m "Energy Forecast Agent"
-```
-Create an empty repository on github.com, then:
-```powershell
-git branch -M main
 git remote add origin https://github.com/<you>/energy-forecast-agent.git
 git push -u origin main
 ```
 
-## 3a. Deploy on Hugging Face Spaces (recommended)
+## 3a. Deploy on Render (recommended, free)
 
-1. Create an account at https://huggingface.co and an **access token** with *write* permission
-   (Settings → Access Tokens).
-2. **New Space** → name it `energy-forecast-agent` → SDK **Docker** → template **Blank** → **Public**.
-3. In the Space: **Settings → Variables and secrets → New secret**: name `GROQ_API_KEY`, value your key.
-4. Push the code (use your HF username, and the token as the password):
-   ```powershell
-   git remote add space https://huggingface.co/spaces/<you>/energy-forecast-agent
-   git push space main
-   ```
-5. The Space builds the Docker image (5–10 minutes the first time) and goes live at
-   `https://huggingface.co/spaces/<you>/energy-forecast-agent`.
+1. Open https://render.com/deploy?repo=https://github.com/SarahGit345/energy-forecast-agent
+   (for your own fork, replace the repo URL) and sign in with GitHub.
+2. Render reads `render.yaml`: one free web service built from the `Dockerfile`.
+   When it asks for `GROQ_API_KEY`, paste your Groq key. It is stored as a secret on Render.
+3. Click **Deploy**. The first build takes about 5-10 minutes. The site goes live at
+   `https://energy-forecast-agent.onrender.com` (or a similar name if that one is taken).
 
-The block at the top of `README.md` (between the `---` lines) is the Space's configuration.
-
-To update the site later: commit, then `git push origin main` and `git push space main`.
+Every push to `main` redeploys automatically.
 
 ## 3b. Or deploy on AWS EC2
 
@@ -66,9 +53,9 @@ To update the site later: commit, then `git push origin main` and `git push spac
    (e.g. `t3.micro`), and a security group allowing **HTTP (port 80)** and SSH from your IP.
 2. Connect (EC2 Instance Connect in the browser is simplest) and run:
    ```bash
-   sudo apt-get update && sudo apt-get install -y docker.io git git-lfs
+   sudo apt-get update && sudo apt-get install -y docker.io git
    sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile  # 1 GB RAM needs swap to build
-   git clone https://github.com/<you>/energy-forecast-agent.git && cd energy-forecast-agent && git lfs pull
+   git clone https://github.com/<you>/energy-forecast-agent.git && cd energy-forecast-agent
    sudo docker build -t efa .
    sudo docker run -d --restart unless-stopped -p 80:7860 -e GROQ_API_KEY=gsk_... --name efa efa
    ```
@@ -85,5 +72,7 @@ docker run -p 7860:7860 -e GROQ_API_KEY=gsk_... efa      # then open http://loca
 
 - The AI agent runs on Groq's `openai/gpt-oss-120b`, not the local `qwen3:8b` that the evaluation in the
   README measured. The app labels which model ran.
+- The free Render server is small: a rules-only run takes longer than on a laptop, and the first visit after
+  a quiet spell waits about a minute for the server to wake up.
 - Free-tier limits: if Groq's daily quota or the app's own daily cap runs out, AI mode is switched off
   until the next day. Rules-only mode always works.

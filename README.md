@@ -1,14 +1,3 @@
----
-title: Energy Forecast Agent
-emoji: 🌬️
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
-pinned: false
-short_description: Day-ahead wind forecasting and an LLM data-cleaning agent
----
-
 # Energy Forecast Agent
 
 [![tests](https://github.com/SarahGit345/energy-forecast-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/SarahGit345/energy-forecast-agent/actions/workflows/tests.yml)
@@ -90,7 +79,7 @@ Besides the Streamlit dashboard, there is a small web app in [web/](web/): a **R
 
 It has four pages: **Home** (what the project does, key results, a live preview chart), **Forecast** (a dashboard: period presets, model toggles, actual-vs-forecast chart, error by hour of day, model leaderboard), **Data agent** (pick a sample or drag in a CSV, watch the five graph steps run live, then browse issues, cleaning steps, before/after charts and the report) and **How it works** (the key ideas and the agent evaluation). Results are read live from the saved metrics and evaluation files.
 
-**Online demo:** the app can be deployed for free with Docker on Hugging Face Spaces (or AWS EC2), using Groq's free LLM tier for the AI agent. See [DEPLOY.md](DEPLOY.md).
+**Online demo:** the app deploys for free with Docker on Render (or AWS EC2), using Groq's free LLM tier for the AI agent. See [DEPLOY.md](DEPLOY.md).
 
 ```powershell
 cd web

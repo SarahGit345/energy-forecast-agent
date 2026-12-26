@@ -1,3 +1,0 @@
-# Binary files go through Git LFS: Hugging Face Spaces rejects plain binary files in git.
-*.png filter=lfs diff=lfs merge=lfs -text
-*.sqlite filter=lfs diff=lfs merge=lfs -text

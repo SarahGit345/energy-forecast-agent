@@ -1,0 +1,14 @@
+# Render Blueprint: one free web service built from the Dockerfile.
+# Deploy: https://render.com/deploy?repo=https://github.com/SarahGit345/energy-forecast-agent
+# Render asks for GROQ_API_KEY when you create the service (sync: false = never stored in this file).
+services:
+  - type: web
+    name: energy-forecast-agent
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/range
+    autoDeploy: true
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
