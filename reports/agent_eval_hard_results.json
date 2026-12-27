@@ -4,8 +4,8 @@
     "table": [
       {
         "type": "missing_block",
-        "truth": 5,
-        "detected": 5,
+        "truth": 10,
+        "detected": 10,
         "false_alarms": 0,
         "recall": 1.0,
         "precision": 1.0,
@@ -13,17 +13,17 @@
       },
       {
         "type": "spike",
-        "truth": 12,
-        "detected": 12,
-        "false_alarms": 136,
+        "truth": 24,
+        "detected": 24,
+        "false_alarms": 269,
         "recall": 1.0,
-        "precision": 0.08108108108108109,
+        "precision": 0.08191126279863481,
         "fixed_correctly": 1.0
       },
       {
         "type": "duplicate",
-        "truth": 5,
-        "detected": 5,
+        "truth": 10,
+        "detected": 10,
         "false_alarms": 0,
         "recall": 1.0,
         "precision": 1.0,
@@ -31,20 +31,20 @@
       },
       {
         "type": "unit_error",
-        "truth": 3,
-        "detected": 3,
-        "false_alarms": 123,
+        "truth": 6,
+        "detected": 6,
+        "false_alarms": 246,
         "recall": 1.0,
         "precision": 0.023809523809523808,
-        "fixed_correctly": 0.6666666666666666
+        "fixed_correctly": 0.5
       },
       {
         "type": "stuck",
-        "truth": 8,
-        "detected": 8,
-        "false_alarms": 125,
+        "truth": 14,
+        "detected": 14,
+        "false_alarms": 250,
         "recall": 1.0,
-        "precision": 0.06015037593984962,
+        "precision": 0.05303030303030303,
         "fixed_correctly": 1.0
       },
       {
@@ -58,18 +58,18 @@
       },
       {
         "type": "all",
-        "truth": 33,
-        "detected": 33,
-        "false_alarms": 384,
+        "truth": 64,
+        "detected": 64,
+        "false_alarms": 765,
         "recall": 1.0,
-        "precision": 0.07913669064748201,
-        "fixed_correctly": 0.9696969696969697
+        "precision": 0.07720144752714113,
+        "fixed_correctly": 0.953125
       }
     ],
     "per_file": [
       {
         "file": "hard_01",
-        "runtime_s": 8.5,
+        "runtime_s": 21.1,
         "issues": 82,
         "truth": 6,
         "missed": [],
@@ -391,7 +391,7 @@
       },
       {
         "file": "hard_02",
-        "runtime_s": 5.5,
+        "runtime_s": 7.9,
         "issues": 85,
         "truth": 8,
         "missed": [],
@@ -717,7 +717,7 @@
       },
       {
         "file": "hard_03",
-        "runtime_s": 5.2,
+        "runtime_s": 7.8,
         "issues": 85,
         "truth": 7,
         "missed": [],
@@ -1047,7 +1047,7 @@
       },
       {
         "file": "hard_04",
-        "runtime_s": 4.9,
+        "runtime_s": 8.7,
         "issues": 83,
         "truth": 6,
         "missed": [],
@@ -1373,7 +1373,7 @@
       },
       {
         "file": "hard_05",
-        "runtime_s": 4.7,
+        "runtime_s": 11.7,
         "issues": 82,
         "truth": 6,
         "missed": [],
@@ -1692,20 +1692,1634 @@
         "damaged_cells": 698,
         "dismissed": 1,
         "notes": []
+      },
+      {
+        "file": "hard_06",
+        "runtime_s": 11.6,
+        "issues": 81,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 2,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 20,
+        "llm_calls": 0,
+        "damaged_cells": 688,
+        "dismissed": 1,
+        "notes": []
+      },
+      {
+        "file": "hard_07",
+        "runtime_s": 9.6,
+        "issues": 86,
+        "truth": 8,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "load"
+          ],
+          [
+            "spike",
+            "load"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 20,
+        "llm_calls": 0,
+        "damaged_cells": 700,
+        "dismissed": 1,
+        "notes": []
+      },
+      {
+        "file": "hard_08",
+        "runtime_s": 8.2,
+        "issues": 82,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 20,
+        "llm_calls": 0,
+        "damaged_cells": 698,
+        "dismissed": 1,
+        "notes": []
+      },
+      {
+        "file": "hard_09",
+        "runtime_s": 6.9,
+        "issues": 81,
+        "truth": 5,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 20,
+        "llm_calls": 0,
+        "damaged_cells": 698,
+        "dismissed": 1,
+        "notes": []
+      },
+      {
+        "file": "hard_10",
+        "runtime_s": 7.6,
+        "issues": 82,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 0,
+        "llm_tool_calls_accepted": 0,
+        "guard_calls": 20,
+        "llm_calls": 0,
+        "damaged_cells": 695,
+        "dismissed": 1,
+        "notes": []
       }
     ],
     "sensitivity": "high",
-    "damaged_cells": 3484,
-    "runtime_median_s": 5.2,
-    "runtime_p95_s": 7.8999999999999995
+    "damaged_cells": 6963,
+    "runtime_median_s": 8.45,
+    "runtime_p95_s": 16.86999999999999
   },
   {
     "label": "agent_groq_openai_gpt-oss-120b_hard",
     "table": [
       {
         "type": "missing_block",
-        "truth": 5,
-        "detected": 5,
+        "truth": 10,
+        "detected": 10,
         "false_alarms": 0,
         "recall": 1.0,
         "precision": 1.0,
@@ -1713,17 +3327,17 @@
       },
       {
         "type": "spike",
-        "truth": 12,
-        "detected": 11,
-        "false_alarms": 20,
+        "truth": 24,
+        "detected": 22,
+        "false_alarms": 26,
         "recall": 0.9166666666666666,
-        "precision": 0.3548387096774194,
+        "precision": 0.4583333333333333,
         "fixed_correctly": 0.9166666666666666
       },
       {
         "type": "duplicate",
-        "truth": 5,
-        "detected": 5,
+        "truth": 10,
+        "detected": 10,
         "false_alarms": 0,
         "recall": 1.0,
         "precision": 1.0,
@@ -1731,20 +3345,20 @@
       },
       {
         "type": "unit_error",
-        "truth": 3,
-        "detected": 2,
-        "false_alarms": 49,
-        "recall": 0.6666666666666666,
-        "precision": 0.0392156862745098,
-        "fixed_correctly": 0.6666666666666666
+        "truth": 6,
+        "detected": 5,
+        "false_alarms": 121,
+        "recall": 0.8333333333333334,
+        "precision": 0.03968253968253968,
+        "fixed_correctly": 0.5
       },
       {
         "type": "stuck",
-        "truth": 8,
-        "detected": 8,
-        "false_alarms": 8,
+        "truth": 14,
+        "detected": 14,
+        "false_alarms": 66,
         "recall": 1.0,
-        "precision": 0.5,
+        "precision": 0.175,
         "fixed_correctly": 1.0
       },
       {
@@ -1758,12 +3372,12 @@
       },
       {
         "type": "all",
-        "truth": 33,
-        "detected": 31,
-        "false_alarms": 77,
-        "recall": 0.9393939393939394,
-        "precision": 0.28703703703703703,
-        "fixed_correctly": 0.9393939393939394
+        "truth": 64,
+        "detected": 61,
+        "false_alarms": 213,
+        "recall": 0.953125,
+        "precision": 0.22262773722627738,
+        "fixed_correctly": 0.921875
       }
     ],
     "per_file": [
@@ -2175,11 +3789,649 @@
           "diagnose: LLM call failed (attempt 1): BadRequestError: Error code: 400 - {'error': {'message': 'Tool call validation failed: tool call validation failed: parameters for tool Diagnosis did not match schema: errors: [`/decisions/0/severity`: expected string",
           "diagnose: LLM call failed (attempt 1): BadRequestError: Error code: 400 - {'error': {'message': 'Tool call validation failed: tool call validation failed: parameters for tool Diagnosis did not match schema: errors: [`/decisions/0/severity`: expected string"
         ]
+      },
+      {
+        "file": "hard_06",
+        "runtime_s": 161.9,
+        "issues": 41,
+        "truth": 6,
+        "missed": [
+          "spike"
+        ],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 2,
+        "llm_tool_calls": 1,
+        "llm_tool_calls_accepted": 1,
+        "guard_calls": 19,
+        "llm_calls": 11,
+        "damaged_cells": 474,
+        "dismissed": 41,
+        "notes": []
+      },
+      {
+        "file": "hard_07",
+        "runtime_s": 229.9,
+        "issues": 33,
+        "truth": 8,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "unit_error",
+            "solar_generation"
+          ],
+          [
+            "spike",
+            "load"
+          ],
+          [
+            "spike",
+            "load"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 1,
+        "llm_tool_calls_accepted": 1,
+        "guard_calls": 19,
+        "llm_calls": 9,
+        "damaged_cells": 120,
+        "dismissed": 54,
+        "notes": []
+      },
+      {
+        "file": "hard_08",
+        "runtime_s": 227.9,
+        "issues": 36,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 1,
+        "llm_tool_calls_accepted": 1,
+        "guard_calls": 19,
+        "llm_calls": 10,
+        "damaged_cells": 317,
+        "dismissed": 47,
+        "notes": [
+          "diagnose: LLM call failed (attempt 1): BadRequestError: Error code: 400 - {'error': {'message': 'Tool call validation failed: tool call validation failed: parameters for tool Diagnosis did not match schema: errors: [`/decisions/0/severity`: expected string"
+        ]
+      },
+      {
+        "file": "hard_09",
+        "runtime_s": 184.8,
+        "issues": 10,
+        "truth": 5,
+        "missed": [],
+        "false_alarms": [
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 1,
+        "llm_tool_calls_accepted": 1,
+        "guard_calls": 19,
+        "llm_calls": 8,
+        "damaged_cells": 75,
+        "dismissed": 72,
+        "notes": []
+      },
+      {
+        "file": "hard_10",
+        "runtime_s": 218.1,
+        "issues": 46,
+        "truth": 6,
+        "missed": [],
+        "false_alarms": [
+          [
+            "spike",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "unit_error",
+            "wind_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ],
+          [
+            "stuck",
+            "solar_generation"
+          ]
+        ],
+        "fallbacks": [],
+        "rounds": 1,
+        "llm_tool_calls": 1,
+        "llm_tool_calls_accepted": 1,
+        "guard_calls": 19,
+        "llm_calls": 10,
+        "damaged_cells": 513,
+        "dismissed": 37,
+        "notes": []
       }
     ],
     "sensitivity": "high",
-    "damaged_cells": 696,
-    "runtime_median_s": 218.8,
-    "runtime_p95_s": 230.28
+    "damaged_cells": 2195,
+    "runtime_median_s": 218.45,
+    "runtime_p95_s": 231.495
   }
 ]

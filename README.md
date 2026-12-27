@@ -237,20 +237,23 @@ The test above is too easy to show what an LLM adds, because fixed rules already
 - **Rules only** accept every finding. **The LLM** must judge each one, with a short note on how each quantity behaves physically (solar is zero at night, a real wind event comes with a change in wind speed).
 - **New score, damage:** good values outside every injected problem that a pipeline changed anyway.
 
-**Interim results: the first 5 of 10 files (33 problems).** The run stopped when it reached Groq's free daily token limit and will resume from file 6. LLM: Groq `openai/gpt-oss-120b`.
+**Results: all 10 files (64 problems).** LLM: Groq `openai/gpt-oss-120b`. The run took two days because of Groq's free daily token limit; it resumed from the saved files, and no LLM step fell back to rules.
 
-| | Recall | Precision | False alarms | Fixed correctly | Good values damaged | Time per file |
+| | Recall | Precision | False alarms | Fixed correctly | Good values damaged | Time per file (median) |
 |---|---:|---:|---:|---:|---:|---:|
-| Rules only | 100% | 8% | 384 | 97% | 3,484 | 4.5 s |
-| LLM agent | 94% | 29% | 77 | 94% | 696 | 219 s |
+| Rules only | 100% | 8% | 765 | 95% | 6,963 | 8.4 s |
+| LLM agent | 95% | 22% | 213 | 92% | 2,195 | 218 s |
 
-By type (LLM agent vs rules): stuck values 8 of 8 found, false alarms 125 → 8; spikes 11 of 12, false alarms 136 → 20; unit errors 2 of 3, false alarms 123 → 49.
+By type (LLM agent vs rules): stuck values 14 of 14 found, false alarms 250 → 66; spikes 22 of 24, false alarms 269 → 26; unit errors 5 of 6, false alarms 246 → 121.
 
 **What this shows:**
-- **Judgement cuts false alarms and damage by about 80%.** The LLM dismissed almost every "frozen" solar night and most wind ramps. With rules only, those would have been "cleaned", destroying good data.
-- **It costs some recall.** The LLM dismissed 2 of 33 real problems (one spike, one unit error), while the rules caught all 33.
-- **Calm days remain its weak spot.** The LLM still accepted 49 calm-day decoys as unit errors (the rules accepted 123), although the context showed that wind speed had fallen too. Output follows wind speed cubed (0.45³ ≈ 0.09), so a 0.10× drop in output with a 0.45× drop in speed is a calm day, not a unit error. The model didn't make that link.
-- **Neither pipeline is good enough alone.** A 29% precision would still need a human to review. This is the honest case for an LLM here: it is a much better first filter than fixed rules, not a replacement for an analyst.
+- **Judgement cuts false alarms by 72% and damage by 68%.** The LLM dismissed most wind ramps (269 → 26) and, in most files, the "frozen" solar nights. With rules only, those would all have been "cleaned", destroying good data.
+- **It costs some recall.** The LLM dismissed 3 of 64 real problems (two spikes, one unit error), while the rules caught all 64.
+- **It is not consistent.** In 8 files it accepted at most 5 solar nights as frozen sensors; in two files (`hard_06`, `hard_10`) it accepted 24-25 each, although the prompt says solar is zero at night. The same model with the same instructions, at temperature 0, judged the same pattern differently. A simple rule ("a zero run in a solar column at night is normal") would remove this case, which shows that clear-cut physical facts belong in code, not in the prompt.
+- **Calm days remain its weak spot.** The LLM accepted 121 false unit errors, at least 104 of them in wind generation (the rules accepted all 246), although the context showed that wind speed had fallen too. Output follows wind speed cubed (0.45³ ≈ 0.09), so a 0.10× drop in output with a 0.45× drop in speed is a calm day, not a unit error. The model didn't make that link.
+- **Neither pipeline is good enough alone.** A 22% precision still needs a human to review. This is the honest case for an LLM here: it is a much better first filter than fixed rules, not a replacement for an analyst.
+
+**Interim vs final.** After the first 5 files, the reduction looked like about 80% (precision 29%). Files 6-10 were harder for the LLM, mainly because of the two solar files above, so the final figure is lower. The interim figure appeared in an earlier version of this README, so both are given here.
 
 The design was fixed before the full run, and nothing was tuned on its results. One bug was fixed after a one-file trial: the context showed meaningless ratios (e.g. "temperature −12.6×") for columns whose normal level is near zero, so those columns are now left out of the context.
 
