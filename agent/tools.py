@@ -146,8 +146,14 @@ def find_missing(df: pd.DataFrame) -> list[Finding]:
             detail=f"{hours} hourly rows are absent from the time index",
             suggested_type="missing_block"))
 
+    # NaN runs are measured on a one-row-per-hour grid, so an absent hour inside a run of
+    # empty values makes it one longer gap (hours = end - start + 1), never two short ones.
+    # Runs made only of absent hours are skipped: the index_gap finding above covers them.
+    hourly = u.asfreq("h")
     for col in value_columns(u):
-        for start, end, n in _runs(u[col].isna()):
+        for start, end, n in _runs(hourly[col].isna()):
+            if not u.loc[start:end, col].isna().any():
+                continue
             flagged = _is_flagged(u, col, start, end)
             findings.append(Finding(
                 id="", tool="find_missing", kind="nan_run", column=col,
@@ -411,18 +417,31 @@ def apply_cleaning(df: pd.DataFrame, step: CleaningStep) -> tuple[pd.DataFrame, 
             return done(df, "skipped", "no rows in the requested period")
 
         if step.action == "interpolate_gap":
-            changed = 0
+            # A gap's length is the WHOLE run of empty hours it belongs to, not just the part
+            # inside the requested period: otherwise an absent hour in the middle of a long gap
+            # would be filled from values many hours away.
+            changed, too_long = 0, []
             for col in cols:
-                for s, e, n in _runs(out[col].isna() & mask):
+                allowed = pd.Series(False, index=out.index)
+                for s, e, n in _runs(out[col].isna()):
+                    in_run = (out.index >= s) & (out.index <= e)
+                    if not (in_run & mask).any():
+                        continue
                     if n > MAX_INTERPOLATE_HOURS:
-                        return done(df, "skipped",
-                                    f"gap of {n} h in {col} is longer than {MAX_INTERPOLATE_HOURS} h: "
-                                    "values must not be invented; use mark_gap")
+                        too_long.append(f"{n} h in {col}")
+                    else:
+                        allowed |= in_run
                 filled = out[col].interpolate(method="time", limit_area="inside")
-                fill_mask = out[col].isna() & mask & filled.notna()
+                fill_mask = out[col].isna() & mask & allowed & filled.notna()
                 out.loc[fill_mask, col] = filled[fill_mask]
                 changed += int(fill_mask.sum())
-            return done(out, "applied", f"linearly interpolated {changed} values", changed)
+            if too_long and changed == 0:
+                return done(df, "skipped",
+                            f"gap of {', '.join(too_long)} is longer than {MAX_INTERPOLATE_HOURS} h: "
+                            "values must not be invented; use mark_gap")
+            note = (f"; left gaps of {', '.join(too_long)} empty (longer than {MAX_INTERPOLATE_HOURS} h)"
+                    if too_long else "")
+            return done(out, "applied", f"linearly interpolated {changed} values{note}", changed)
 
         if step.action == "mark_gap":
             marked = 0

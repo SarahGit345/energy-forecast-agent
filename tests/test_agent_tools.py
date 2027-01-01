@@ -123,3 +123,33 @@ def test_plot_and_patterns(clean, tmp_path):
     pat = tools.describe_patterns(clean)
     assert "wind_generation vs windspeed_100m" in pat["correlation"]
     assert pat["correlation"]["wind_generation vs windspeed_100m"] > 0.9
+
+
+def _absent_hour_inside_long_gap():
+    """Hour 03 is absent. wind: 1-hour gap. load: empty 01-02 and 04-09, so with 03 one 9-hour gap."""
+    idx = pd.date_range("2019-01-01", periods=12, freq="h", tz="UTC").delete(3)
+    wind = [10, 20, 30, 50, 60, np.nan, np.nan, 90, 100, 110, 120]
+    load = [100] + [np.nan] * 8 + [200, 210]
+    return pd.DataFrame({"wind_generation": wind, "load": load}, index=idx, dtype=float)
+
+
+def test_find_missing_counts_an_absent_hour_inside_a_nan_run():
+    found = tools.find_missing(_absent_hour_inside_long_gap())
+    runs = [(f.kind, f.column, f.start[11:13], f.end[11:13], f.hours) for f in found]
+    assert runs == [
+        ("index_gap", None, "03", "03", 1),
+        ("nan_run", "wind_generation", "06", "07", 2),  # the absent hour alone is left to index_gap
+        ("nan_run", "load", "01", "09", 9),             # one 9-hour gap, hours == span, not 8
+    ]
+
+
+def test_interpolate_never_fills_an_absent_hour_inside_a_long_gap():
+    df = _absent_hour_inside_long_gap()
+    out, log = tools.apply_cleaning(df, step("interpolate_gap", None, "2019-01-01T03:00:00Z", "2019-01-01T03:00:00Z"))
+    assert log.status == "applied" and "9 h in load" in log.message
+    assert out.loc["2019-01-01 03:00", "wind_generation"] == 40   # short gap: filled
+    assert np.isnan(out.loc["2019-01-01 03:00", "load"])          # part of a 9-hour gap: left empty
+
+    only_load = step("interpolate_gap", "load", "2019-01-01T03:00:00Z", "2019-01-01T03:00:00Z")
+    out, log = tools.apply_cleaning(df, only_load)
+    assert log.status == "skipped" and "must not be invented" in log.message
