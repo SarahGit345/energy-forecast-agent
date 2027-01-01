@@ -18,6 +18,10 @@ jobs:
       - name: Run tests
         # All tests use small hand-made data and a fake LLM: no downloads, no API keys.
         run: python -m pytest -q
+      - name: Golden-dataset evaluation of the MCP server (real server over stdio)
+        run: |
+          python -m mcp_server.golden
+          cat reports/mcp_golden_results.md >> "$GITHUB_STEP_SUMMARY"
 
   web:
     runs-on: ubuntu-latest

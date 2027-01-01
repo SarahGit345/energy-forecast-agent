@@ -1,0 +1,18 @@
+{
+  "description": "Six complete hours: nothing to report, nothing to fill.",
+  "detect_gaps": {
+    "rows": 6,
+    "expected_rows": 6,
+    "duplicate_timestamps": 0,
+    "missing_rows": [],
+    "column_gaps": []
+  },
+  "fill_short_gaps": {
+    "rows_added": 0,
+    "values_filled": 0,
+    "values_left_missing": 0,
+    "left_missing": [],
+    "values": {},
+    "flagged": {}
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "description": "Short gaps at the very start and end have no value on one side, so they cannot be interpolated.",
+  "detect_gaps": {
+    "rows": 6,
+    "expected_rows": 6,
+    "duplicate_timestamps": 0,
+    "missing_rows": [],
+    "column_gaps": [
+      {
+        "column": "wind_generation",
+        "start": "2019-01-01T00:00:00Z",
+        "end": "2019-01-01T01:00:00Z",
+        "hours": 2,
+        "fillable": false
+      },
+      {
+        "column": "load",
+        "start": "2019-01-01T05:00:00Z",
+        "end": "2019-01-01T05:00:00Z",
+        "hours": 1,
+        "fillable": false
+      }
+    ]
+  },
+  "fill_short_gaps": {
+    "rows_added": 0,
+    "values_filled": 0,
+    "values_left_missing": 3,
+    "left_missing": [
+      {
+        "column": "wind_generation",
+        "start": "2019-01-01T00:00:00Z",
+        "end": "2019-01-01T01:00:00Z",
+        "hours": 2,
+        "reason": "at the edge of the data (no value on one side)"
+      },
+      {
+        "column": "load",
+        "start": "2019-01-01T05:00:00Z",
+        "end": "2019-01-01T05:00:00Z",
+        "hours": 1,
+        "reason": "at the edge of the data (no value on one side)"
+      }
+    ],
+    "values": {},
+    "flagged": {
+      "wind_generation": [
+        "2019-01-01T00:00:00Z",
+        "2019-01-01T01:00:00Z"
+      ],
+      "load": [
+        "2019-01-01T05:00:00Z"
+      ]
+    }
+  }
+}

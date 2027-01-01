@@ -1,0 +1,9 @@
+{
+  "description": "Half-hourly data: rejected, because the tools assume one row per hour.",
+  "detect_gaps": {
+    "error": "1 timestamps are not on the hour (e.g. 2019-01-01T00:30:00Z)"
+  },
+  "fill_short_gaps": {
+    "error": "not on the hour"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": "Hour 01 appears twice. detect_gaps reports it; fill_short_gaps refuses until duplicates are removed.",
+  "detect_gaps": {
+    "rows": 5,
+    "expected_rows": 4,
+    "duplicate_timestamps": 1,
+    "missing_rows": [],
+    "column_gaps": [
+      {
+        "column": "wind_generation",
+        "start": "2019-01-01T02:00:00Z",
+        "end": "2019-01-01T02:00:00Z",
+        "hours": 1,
+        "fillable": true
+      }
+    ]
+  },
+  "fill_short_gaps": {
+    "error": "1 duplicate timestamps"
+  }
+}

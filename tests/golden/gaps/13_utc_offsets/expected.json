@@ -1,0 +1,30 @@
+{
+  "description": "Timestamps written with a +01:00 offset are converted to UTC before anything else.",
+  "detect_gaps": {
+    "rows": 3,
+    "expected_rows": 3,
+    "duplicate_timestamps": 0,
+    "missing_rows": [],
+    "column_gaps": [
+      {
+        "column": "wind_generation",
+        "start": "2019-01-01T01:00:00Z",
+        "end": "2019-01-01T01:00:00Z",
+        "hours": 1,
+        "fillable": true
+      }
+    ]
+  },
+  "fill_short_gaps": {
+    "rows_added": 0,
+    "values_filled": 1,
+    "values_left_missing": 0,
+    "left_missing": [],
+    "values": {
+      "wind_generation": {
+        "2019-01-01T01:00:00Z": 20
+      }
+    },
+    "flagged": {}
+  }
+}

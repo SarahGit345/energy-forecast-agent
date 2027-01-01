@@ -1,0 +1,9 @@
+{
+  "description": "The timestamp column has the wrong name: both tools say what they found.",
+  "detect_gaps": {
+    "error": "no utc_timestamp column (found: time, wind_generation)"
+  },
+  "fill_short_gaps": {
+    "error": "no utc_timestamp column"
+  }
+}

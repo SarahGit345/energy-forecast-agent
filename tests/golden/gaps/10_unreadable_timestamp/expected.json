@@ -1,0 +1,9 @@
+{
+  "description": "One timestamp cannot be read: rejected with an example of the bad value.",
+  "detect_gaps": {
+    "error": "1 timestamps could not be read, e.g. ['not-a-date']"
+  },
+  "fill_short_gaps": {
+    "error": "could not be read"
+  }
+}

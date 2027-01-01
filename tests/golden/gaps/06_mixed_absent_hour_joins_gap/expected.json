@@ -1,0 +1,72 @@
+{
+  "description": "Hour 03 is absent. In wind it is a 1-hour gap (filled); in load it joins the empty values on both sides into one 9-hour gap (marked), not two short ones.",
+  "detect_gaps": {
+    "rows": 11,
+    "expected_rows": 12,
+    "duplicate_timestamps": 0,
+    "missing_rows": [
+      {
+        "start": "2019-01-01T03:00:00Z",
+        "end": "2019-01-01T03:00:00Z",
+        "hours": 1
+      }
+    ],
+    "column_gaps": [
+      {
+        "column": "wind_generation",
+        "start": "2019-01-01T03:00:00Z",
+        "end": "2019-01-01T03:00:00Z",
+        "hours": 1,
+        "fillable": true
+      },
+      {
+        "column": "wind_generation",
+        "start": "2019-01-01T06:00:00Z",
+        "end": "2019-01-01T07:00:00Z",
+        "hours": 2,
+        "fillable": true
+      },
+      {
+        "column": "load",
+        "start": "2019-01-01T01:00:00Z",
+        "end": "2019-01-01T09:00:00Z",
+        "hours": 9,
+        "fillable": false
+      }
+    ]
+  },
+  "fill_short_gaps": {
+    "rows_added": 1,
+    "values_filled": 3,
+    "values_left_missing": 9,
+    "left_missing": [
+      {
+        "column": "load",
+        "start": "2019-01-01T01:00:00Z",
+        "end": "2019-01-01T09:00:00Z",
+        "hours": 9,
+        "reason": "longer than 6 h"
+      }
+    ],
+    "values": {
+      "wind_generation": {
+        "2019-01-01T03:00:00Z": 40,
+        "2019-01-01T06:00:00Z": 70,
+        "2019-01-01T07:00:00Z": 80
+      }
+    },
+    "flagged": {
+      "load": [
+        "2019-01-01T01:00:00Z",
+        "2019-01-01T02:00:00Z",
+        "2019-01-01T03:00:00Z",
+        "2019-01-01T04:00:00Z",
+        "2019-01-01T05:00:00Z",
+        "2019-01-01T06:00:00Z",
+        "2019-01-01T07:00:00Z",
+        "2019-01-01T08:00:00Z",
+        "2019-01-01T09:00:00Z"
+      ]
+    }
+  }
+}
